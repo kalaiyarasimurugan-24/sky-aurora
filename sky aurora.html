@@ -1,0 +1,1612 @@
+::variant="standard" id="73182"}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SKY AURORA | Beyond the Northern Lights</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=Orbitron:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* =====================================
+   SKY AURORA
+   CINEMATIC CELESTIAL EXPERIENCE
+   ===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --background: #030711;
+    --secondary: #080f20;
+    --white: #f5f7ff;
+    --muted: #a4afc5;
+    --green: #6affc5;
+    --blue: #72d9ff;
+    --purple: #b38aff;
+}
+
+body {
+    background: var(--background);
+    color: var(--white);
+    font-family: 'Inter', sans-serif;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.section-padding {
+    padding: 120px 9%;
+}
+
+::selection {
+    background: #73fbd3;
+    color: #030711;
+}
+
+
+/* =====================================
+   STAR BACKGROUND
+   ===================================== */
+
+.stars,
+.stars-two,
+.stars-three {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+    background-image:
+        radial-gradient(1px 1px at 10% 20%, white, transparent),
+        radial-gradient(2px 2px at 30% 70%, white, transparent),
+        radial-gradient(1px 1px at 50% 40%, white, transparent),
+        radial-gradient(2px 2px at 80% 30%, white, transparent),
+        radial-gradient(1px 1px at 90% 80%, white, transparent),
+        radial-gradient(1px 1px at 60% 90%, white, transparent),
+        radial-gradient(2px 2px at 20% 90%, white, transparent);
+    background-size: 350px 350px;
+    animation: starsMove 90s linear infinite;
+}
+
+.stars-two {
+    background-size: 250px 250px;
+    opacity: .5;
+    animation-duration: 120s;
+    animation-direction: reverse;
+}
+
+.stars-three {
+    background-size: 450px 450px;
+    opacity: .3;
+    animation-duration: 150s;
+}
+
+@keyframes starsMove {
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(-350px);
+    }
+}
+
+
+/* =====================================
+   NAVIGATION
+   ===================================== */
+
+header {
+    height: 85px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: absolute;
+    width: 100%;
+    top: 0;
+    z-index: 20;
+    border-bottom: 1px solid rgba(255,255,255,.1);
+    background: rgba(3,7,17,.3);
+    backdrop-filter: blur(15px);
+}
+
+.logo {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.logo span {
+    color: var(--green);
+}
+
+nav {
+    display: flex;
+    gap: 35px;
+}
+
+nav a {
+    font-size: 12px;
+    color: #c3cde0;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: var(--green);
+}
+
+.nav-button {
+    padding: 12px 22px;
+    border: 1px solid var(--green);
+    color: var(--green);
+    font-size: 11px;
+    letter-spacing: 1px;
+    transition: .3s;
+}
+
+.nav-button:hover {
+    background: var(--green);
+    color: #030711;
+}
+
+
+/* =====================================
+   HERO SECTION
+   ===================================== */
+
+.hero {
+    min-height: 100vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background:
+        linear-gradient(180deg,
+        rgba(3,7,17,.05),
+        rgba(3,7,17,.2),
+        #030711),
+        url('https://images.unsplash.com/photo-1531366936337-7c912a4589a7?q=90&w=2200')
+        center/cover no-repeat;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg,
+        rgba(3,7,17,.6),
+        transparent,
+        rgba(3,7,17,.3));
+}
+
+.hero-content {
+    position: relative;
+    z-index: 5;
+    text-align: center;
+    padding: 130px 20px 100px;
+}
+
+.eyebrow {
+    font-size: 11px;
+    letter-spacing: 6px;
+    color: var(--green);
+    margin-bottom: 30px;
+}
+
+.hero h1 {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(70px, 12vw, 150px);
+    font-weight: 400;
+    line-height: .95;
+    letter-spacing: 12px;
+    text-shadow: 0 0 35px rgba(105,255,200,.25);
+}
+
+.hero h1 span {
+    background: linear-gradient(90deg,
+        #a1ffe3,
+        #a8d9ff,
+        #d7a7ff,
+        #ffb9e7);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.line {
+    height: 1px;
+    width: 150px;
+    margin: 35px auto;
+    background: linear-gradient(90deg,
+        transparent,
+        var(--green),
+        transparent);
+}
+
+.hero-description {
+    max-width: 550px;
+    margin: auto;
+    line-height: 2;
+    font-size: 14px;
+    color: #e1e8f3;
+    font-weight: 300;
+}
+
+.explore-button {
+    display: inline-block;
+    margin-top: 40px;
+    padding: 17px 30px;
+    border: 1px solid rgba(120,255,210,.7);
+    color: var(--green);
+    font-size: 11px;
+    letter-spacing: 2px;
+    transition: .4s;
+}
+
+.explore-button span {
+    margin-left: 20px;
+}
+
+.explore-button:hover {
+    background: var(--green);
+    color: #030711;
+    box-shadow: 0 0 30px rgba(100,255,200,.4);
+}
+
+.scroll-text {
+    margin-top: 85px;
+    font-size: 9px;
+    letter-spacing: 4px;
+    color: #d0d8e7;
+}
+
+.scroll-line {
+    height: 40px;
+    width: 1px;
+    margin: 15px auto 0;
+    background: linear-gradient(var(--green), transparent);
+}
+
+.hero-bottom {
+    position: absolute;
+    bottom: 30px;
+    width: 84%;
+    left: 8%;
+    display: flex;
+    justify-content: space-between;
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #d1d9e9;
+}
+
+
+/* =====================================
+   CSS AURORA ANIMATION
+   ===================================== */
+
+.aurora {
+    position: absolute;
+    width: 90%;
+    height: 350px;
+    left: 5%;
+    top: 12%;
+    pointer-events: none;
+    filter: blur(65px);
+    opacity: .35;
+    border-radius: 50%;
+    transform: rotate(-15deg);
+    mix-blend-mode: screen;
+    z-index: 2;
+}
+
+.aurora-one {
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #00ff9d,
+        #00bfff,
+        transparent
+    );
+    animation: auroraMove 12s ease-in-out infinite alternate;
+}
+
+.aurora-two {
+    top: 25%;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #9d4edd,
+        #ff69cf,
+        transparent
+    );
+    opacity: .25;
+    animation: auroraMove 16s ease-in-out infinite alternate-reverse;
+}
+
+.aurora-three {
+    top: 40%;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #00e5a0,
+        #7e8bff,
+        transparent
+    );
+    opacity: .2;
+    animation: auroraMove 20s ease-in-out infinite alternate;
+}
+
+@keyframes auroraMove {
+    0% {
+        transform: translateX(-8%) rotate(-15deg) scaleY(.8);
+    }
+
+    50% {
+        transform: translateX(5%) rotate(10deg) scaleY(1.3);
+    }
+
+    100% {
+        transform: translateX(10%) rotate(-8deg) scaleY(.9);
+    }
+}
+
+
+/* =====================================
+   SECTION LABEL
+   ===================================== */
+
+.section-label {
+    font-family: 'Orbitron', sans-serif;
+    color: var(--green);
+    font-size: 10px;
+    letter-spacing: 4px;
+    margin-bottom: 50px;
+}
+
+
+/* =====================================
+   INTRODUCTION
+   ===================================== */
+
+.intro {
+    position: relative;
+    z-index: 2;
+}
+
+.intro-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+}
+
+.intro h2,
+.aurora-heading h2,
+.center-heading h2 {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(38px, 5vw, 70px);
+    line-height: 1.3;
+    font-weight: 400;
+    letter-spacing: 2px;
+}
+
+.intro h2 span,
+.aurora-heading h2 span,
+.center-heading h2 span {
+    color: var(--green);
+}
+
+.intro-text p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 2;
+    margin-bottom: 25px;
+}
+
+.stats {
+    margin-top: 100px;
+    padding: 45px;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    border: 1px solid rgba(255,255,255,.1);
+    background: linear-gradient(120deg,
+        rgba(35,77,80,.15),
+        rgba(40,40,90,.15));
+}
+
+.stat-card {
+    text-align: center;
+    border-right: 1px solid rgba(255,255,255,.1);
+}
+
+.stat-card:last-child {
+    border: none;
+}
+
+.stat-card h3 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 38px;
+    color: var(--green);
+    margin-bottom: 12px;
+}
+
+.stat-card p {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: var(--muted);
+}
+
+
+/* =====================================
+   AURORA SECTION
+   ===================================== */
+
+.aurora-section {
+    position: relative;
+    z-index: 2;
+    background: linear-gradient(
+        180deg,
+        transparent,
+        rgba(12,30,40,.4),
+        transparent
+    );
+}
+
+.aurora-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    margin-bottom: 70px;
+    gap: 30px;
+}
+
+.aurora-heading p {
+    max-width: 300px;
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 2;
+}
+
+.aurora-showcase {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    min-height: 430px;
+    margin-bottom: 70px;
+    border: 1px solid rgba(255,255,255,.1);
+    background: rgba(255,255,255,.025);
+    overflow: hidden;
+}
+
+.aurora-showcase.reverse {
+    grid-template-columns: 1fr 1.3fr;
+}
+
+.aurora-showcase.reverse .aurora-image {
+    order: 2;
+}
+
+.aurora-image {
+    min-height: 430px;
+    position: relative;
+    display: flex;
+    align-items: end;
+    background:
+        linear-gradient(0deg,rgba(0,0,0,.75),transparent 70%),
+        url('https://images.unsplash.com/photo-1483347756197-71ef80e95f73?q=85&w=1400')
+        center/cover;
+    transition: .6s;
+}
+
+.aurora-image:hover {
+    background-size: 110%;
+}
+
+.aurora-image.southern {
+    background-image:
+        linear-gradient(0deg,rgba(0,0,0,.75),transparent 70%),
+        url('https://images.unsplash.com/photo-1519681393784-d120267933ba?q=85&w=1400');
+    background-position: center;
+}
+
+.image-overlay {
+    padding: 40px;
+    position: relative;
+}
+
+.image-overlay span {
+    color: var(--green);
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+.image-overlay h3 {
+    font-family: 'Cinzel', serif;
+    font-size: 28px;
+    margin: 12px 0;
+}
+
+.image-overlay p {
+    font-size: 12px;
+    color: #d1d9e9;
+}
+
+.aurora-details {
+    padding: 55px 45px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.detail-number {
+    color: var(--green);
+    font-family: 'Orbitron', sans-serif;
+    font-size: 12px;
+    margin-bottom: 25px;
+}
+
+.aurora-details h3 {
+    font-family: 'Cinzel', serif;
+    font-size: 35px;
+    line-height: 1.4;
+    font-weight: 400;
+    margin-bottom: 25px;
+}
+
+.aurora-details p {
+    font-size: 13px;
+    color: var(--muted);
+    line-height: 2;
+    margin-bottom: 15px;
+}
+
+.location {
+    margin-top: 20px;
+    border-top: 1px solid rgba(255,255,255,.1);
+    padding-top: 25px;
+}
+
+.location span {
+    font-size: 9px;
+    color: var(--green);
+    letter-spacing: 2px;
+}
+
+.location h4 {
+    font-size: 12px;
+    margin-top: 12px;
+    font-weight: 400;
+}
+
+
+/* =====================================
+   SCIENCE SECTION
+   ===================================== */
+
+.science-section {
+    position: relative;
+    z-index: 2;
+}
+
+.center-heading {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 70px;
+}
+
+.center-heading p {
+    font-size: 13px;
+    line-height: 2;
+    color: var(--muted);
+    margin-top: 25px;
+}
+
+.science-grid {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+}
+
+.science-card {
+    padding: 35px 25px;
+    min-height: 310px;
+    border: 1px solid rgba(255,255,255,.1);
+    background: linear-gradient(150deg,
+        rgba(24,67,75,.18),
+        rgba(25,30,60,.2));
+    transition: .4s;
+}
+
+.science-card:hover {
+    transform: translateY(-12px);
+    border-color: var(--green);
+    box-shadow: 0 15px 50px rgba(0,255,180,.08);
+}
+
+.science-icon {
+    font-size: 35px;
+    color: var(--green);
+    margin-bottom: 30px;
+    text-shadow: 0 0 20px var(--green);
+}
+
+.science-card span {
+    font-family: 'Orbitron', sans-serif;
+    color: var(--green);
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.science-card h3 {
+    font-family: 'Cinzel', serif;
+    font-size: 17px;
+    margin: 20px 0;
+}
+
+.science-card p {
+    font-size: 12px;
+    line-height: 2;
+    color: var(--muted);
+}
+
+
+/* =====================================
+   COLOURS SECTION
+   ===================================== */
+
+.colours-section {
+    position: relative;
+    z-index: 2;
+    background: linear-gradient(
+        180deg,
+        rgba(15,24,48,.3),
+        rgba(3,7,17,.8)
+    );
+}
+
+.colour-grid {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+}
+
+.colour-card {
+    position: relative;
+    overflow: hidden;
+    padding: 35px 25px;
+    min-height: 300px;
+    border: 1px solid rgba(255,255,255,.1);
+    background: rgba(255,255,255,.025);
+    transition: .4s;
+}
+
+.colour-card:hover {
+    transform: translateY(-10px);
+    border-color: rgba(255,255,255,.5);
+}
+
+.colour-glow {
+    height: 5px;
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    box-shadow: 0 0 30px currentColor;
+}
+
+.green .colour-glow {
+    background: #00ff9d;
+    color: #00ff9d;
+}
+
+.purple .colour-glow {
+    background: #b56aff;
+    color: #b56aff;
+}
+
+.pink .colour-glow {
+    background: #ff78ca;
+    color: #ff78ca;
+}
+
+.red .colour-glow {
+    background: #ff626d;
+    color: #ff626d;
+}
+
+.colour-card h3 {
+    font-family: 'Cinzel', serif;
+    font-size: 19px;
+    margin-top: 25px;
+    margin-bottom: 12px;
+}
+
+.colour-card span {
+    font-size: 9px;
+    letter-spacing: 3px;
+    color: var(--green);
+}
+
+.colour-card p {
+    margin-top: 25px;
+    font-size: 12px;
+    color: var(--muted);
+    line-height: 2;
+}
+
+
+/* =====================================
+   UNIVERSE SECTION
+   ===================================== */
+
+.universe-section {
+    position: relative;
+    z-index: 2;
+}
+
+.universe-grid {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 25px;
+}
+
+.space-card {
+    height: 370px;
+    position: relative;
+    display: flex;
+    align-items: end;
+    overflow: hidden;
+    border: 1px solid rgba(255,255,255,.1);
+    background-size: cover;
+    background-position: center;
+    transition: .5s;
+}
+
+.space-card:hover {
+    transform: scale(1.02);
+    border-color: var(--green);
+}
+
+.space-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        0deg,
+        rgba(3,7,17,.95),
+        rgba(3,7,17,.1)
+    );
+    transition: .4s;
+}
+
+.space-card:hover::before {
+    background: linear-gradient(
+        0deg,
+        rgba(3,7,17,.9),
+        rgba(3,7,17,.2)
+    );
+}
+
+.galaxy {
+    background-image:
+        url('https://images.unsplash.com/photo-1462331940025-496dfbfc7564?q=85&w=1200');
+}
+
+.blackhole {
+    background-image:
+        url('https://images.unsplash.com/photo-1462331940025-496dfbfc7564?q=85&w=1200');
+    background-position: 75% center;
+}
+
+.planets {
+    background-image:
+        url('https://images.unsplash.com/photo-1614730321146-b6fa6a46bcb4?q=85&w=1200');
+}
+
+.nebula {
+    background-image:
+        url('https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=85&w=1200');
+}
+
+.space-card-content {
+    position: relative;
+    z-index: 2;
+    padding: 40px;
+    max-width: 450px;
+}
+
+.space-card-content span {
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: var(--green);
+}
+
+.space-card-content h3 {
+    font-family: 'Cinzel', serif;
+    font-size: 30px;
+    font-weight: 400;
+    margin: 15px 0;
+}
+
+.space-card-content p {
+    font-size: 12px;
+    color: #c0c9da;
+    line-height: 1.9;
+}
+
+
+/* =====================================
+   QUOTE SECTION
+   ===================================== */
+
+.quote-section {
+    position: relative;
+    z-index: 2;
+    min-height: 550px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 100px 20px;
+    overflow: hidden;
+    background:
+        linear-gradient(rgba(3,7,17,.5),rgba(3,7,17,.85)),
+        url('https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?q=85&w=1800')
+        center/cover fixed;
+}
+
+.quote-content {
+    position: relative;
+    z-index: 2;
+}
+
+.quote-content span {
+    font-family: 'Orbitron', sans-serif;
+    color: var(--green);
+    font-size: 10px;
+    letter-spacing: 5px;
+}
+
+.quote-content h2 {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(25px,4vw,48px);
+    font-weight: 400;
+    line-height: 1.6;
+    margin: 35px 0;
+}
+
+.quote-content p {
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: var(--green);
+}
+
+
+/* =====================================
+   FOOTER
+   ===================================== */
+
+footer {
+    position: relative;
+    z-index: 2;
+    padding: 80px 9% 25px;
+    background: #02050c;
+    border-top: 1px solid rgba(255,255,255,.1);
+}
+
+.footer-main {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 70px;
+    padding-bottom: 65px;
+}
+
+.footer-main h2 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 25px;
+    letter-spacing: 3px;
+}
+
+.footer-main h2 span {
+    color: var(--green);
+}
+
+.footer-main p {
+    max-width: 350px;
+    margin-top: 25px;
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 2;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.footer-links h4 {
+    color: var(--green);
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    font-size: 12px;
+    color: var(--muted);
+    transition: .3s;
+}
+
+.footer-links a:hover {
+    color: var(--green);
+}
+
+.footer-bottom {
+    padding-top: 25px;
+    border-top: 1px solid rgba(255,255,255,.1);
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    font-size: 9px;
+    letter-spacing: 1px;
+    color: #718096;
+}
+
+
+/* =====================================
+   RESPONSIVE DESIGN
+   ===================================== */
+
+@media(max-width:1000px) {
+
+    header {
+        padding: 0 4%;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    .section-padding {
+        padding: 90px 6%;
+    }
+
+    .science-grid,
+    .colour-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .intro-grid {
+        gap: 35px;
+    }
+
+}
+
+@media(max-width:700px) {
+
+    header {
+        height: auto;
+        min-height: 80px;
+        flex-wrap: wrap;
+        padding: 20px 5%;
+        gap: 20px;
+    }
+
+    nav {
+        order: 3;
+        width: 100%;
+        justify-content: space-between;
+        gap: 8px;
+        overflow-x: auto;
+    }
+
+    nav a {
+        font-size: 10px;
+        white-space: nowrap;
+    }
+
+    .nav-button {
+        font-size: 9px;
+        padding: 10px;
+    }
+
+    .hero {
+        min-height: 850px;
+    }
+
+    .hero h1 {
+        letter-spacing: 5px;
+    }
+
+    .hero-bottom {
+        font-size: 7px;
+    }
+
+    .hero-bottom span:nth-child(2) {
+        display: none;
+    }
+
+    .intro-grid,
+    .aurora-showcase,
+    .aurora-showcase.reverse,
+    .universe-grid,
+    .footer-main {
+        grid-template-columns: 1fr;
+    }
+
+    .aurora-showcase.reverse .aurora-image {
+        order: 0;
+    }
+
+    .aurora-heading {
+        display: block;
+    }
+
+    .aurora-heading p {
+        margin-top: 25px;
+    }
+
+    .science-grid,
+    .colour-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .stats {
+        padding: 25px 10px;
+    }
+
+    .stat-card h3 {
+        font-size: 25px;
+    }
+
+    .stat-card p {
+        font-size: 8px;
+    }
+
+    .aurora-details {
+        padding: 40px 25px;
+    }
+
+    .aurora-image {
+        min-height: 300px;
+    }
+
+    .space-card {
+        height: 330px;
+    }
+
+    .footer-main {
+        gap: 40px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        line-height: 2;
+    }
+
+}
+    </style>
+</head>
+
+<body>
+
+<!-- BACKGROUND STARS -->
+
+<div class="stars"></div>
+<div class="stars stars-two"></div>
+<div class="stars stars-three"></div>
+
+
+<!-- NAVIGATION -->
+
+<header>
+    <a href="#home" class="logo">SKY<span> AURORA</span></a>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#aurora">Auroras</a>
+        <a href="#science">Science</a>
+        <a href="#colours">Colours</a>
+        <a href="#universe">Universe</a>
+    </nav>
+
+    <a href="#discover" class="nav-button">EXPLORE SKY</a>
+</header>
+
+
+<!-- HERO SECTION -->
+
+<section class="hero" id="home">
+
+    <div class="aurora aurora-one"></div>
+    <div class="aurora aurora-two"></div>
+    <div class="aurora aurora-three"></div>
+
+    <div class="hero-content">
+
+        <p class="eyebrow">A JOURNEY THROUGH THE COSMOS</p>
+
+        <h1>SKY<br><span>AURORA</span></h1>
+
+        <div class="line"></div>
+
+        <p class="hero-description">
+            Beyond the ordinary skies lies a universe of colours,
+            mysteries and celestial wonders.
+            Discover the magic dancing above our world.
+        </p>
+
+        <a href="#aurora" class="explore-button">
+            DISCOVER THE UNKNOWN <span>↗</span>
+        </a>
+
+        <div class="scroll-text">
+            SCROLL TO EXPLORE
+            <div class="scroll-line"></div>
+        </div>
+
+    </div>
+
+    <div class="hero-bottom">
+        <span>66° NORTH</span>
+        <span>THE BEAUTY OF THE NIGHT SKY</span>
+        <span>EARTH · SPACE · BEYOND</span>
+    </div>
+
+</section>
+
+
+<!-- INTRODUCTION -->
+
+<section class="intro section-padding" id="discover">
+
+    <div class="section-label">01 / THE CELESTIAL WORLD</div>
+
+    <div class="intro-grid">
+
+        <div>
+            <h2>THE SKY IS<br>NEVER <span>EMPTY.</span></h2>
+        </div>
+
+        <div class="intro-text">
+            <p>
+                Above us exists a world of extraordinary beauty.
+                From glowing polar lights to distant galaxies,
+                the night sky holds some of nature's most fascinating
+                phenomena.
+            </p>
+
+            <p>
+                SKY AURORA invites you to explore the wonders
+                of the atmosphere, understand the science behind
+                the lights and discover the mysteries of our universe.
+            </p>
+        </div>
+
+    </div>
+
+    <div class="stats">
+
+        <div class="stat-card">
+            <h3>100+</h3>
+            <p>BILLION GALAXIES</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>8</h3>
+            <p>MAJOR PLANETS</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>∞</h3>
+            <p>UNEXPLORED MYSTERIES</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- AURORA SECTION -->
+
+<section class="aurora-section section-padding" id="aurora">
+
+    <div class="section-label">02 / THE DANCING LIGHTS</div>
+
+    <div class="aurora-heading">
+        <h2>WHEN THE SKY<br><span>COMES ALIVE.</span></h2>
+
+        <p>
+            Nature's most spectacular light show.
+            A breathtaking dance of colour across the polar skies.
+        </p>
+    </div>
+
+    <div class="aurora-showcase">
+
+        <div class="aurora-image">
+            <div class="image-overlay">
+                <span>THE NORTHERN LIGHTS</span>
+                <h3>AURORA BOREALIS</h3>
+                <p>Nature's celestial masterpiece.</p>
+            </div>
+        </div>
+
+        <div class="aurora-details">
+
+            <div class="detail-number">01</div>
+
+            <h3>AURORA<br>BOREALIS</h3>
+
+            <p>
+                The Aurora Borealis, also known as the Northern Lights,
+                is a natural light display predominantly visible in
+                high-latitude regions of the Northern Hemisphere.
+            </p>
+
+            <p>
+                Its shimmering curtains of green, violet, pink and
+                blue illuminate the darkness, creating an unforgettable
+                celestial spectacle.
+            </p>
+
+            <div class="location">
+                <span>BEST KNOWN LOCATIONS</span>
+                <h4>Norway · Iceland · Finland · Canada</h4>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="aurora-showcase reverse">
+
+        <div class="aurora-image southern">
+            <div class="image-overlay">
+                <span>THE SOUTHERN LIGHTS</span>
+                <h3>AURORA AUSTRALIS</h3>
+                <p>The southern hemisphere's hidden wonder.</p>
+            </div>
+        </div>
+
+        <div class="aurora-details">
+
+            <div class="detail-number">02</div>
+
+            <h3>AURORA<br>AUSTRALIS</h3>
+
+            <p>
+                The Aurora Australis is the southern counterpart
+                of the Northern Lights. It occurs when charged
+                particles interact with gases in Earth's atmosphere
+                near the South Pole.
+            </p>
+
+            <p>
+                Its beautiful glowing patterns can be observed
+                from Antarctica and occasionally from southern
+                regions of Australia and New Zealand.
+            </p>
+
+            <div class="location">
+                <span>BEST KNOWN LOCATIONS</span>
+                <h4>Antarctica · Tasmania · New Zealand</h4>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SCIENCE SECTION -->
+
+<section class="science-section section-padding" id="science">
+
+    <div class="section-label">03 / THE SCIENCE BEHIND THE MAGIC</div>
+
+    <div class="center-heading">
+        <h2>HOW DOES THE SKY<br><span>CREATE MAGIC?</span></h2>
+
+        <p>
+            The beautiful auroras are not magic.
+            They are the result of an extraordinary interaction
+            between the Sun, Earth's magnetic field and our atmosphere.
+        </p>
+    </div>
+
+
+    <div class="science-grid">
+
+        <div class="science-card">
+
+            <div class="science-icon">☀</div>
+
+            <span>STEP 01</span>
+
+            <h3>SOLAR WIND</h3>
+
+            <p>
+                The Sun continuously releases charged particles
+                into space. This stream of particles is called
+                the solar wind.
+            </p>
+
+        </div>
+
+
+        <div class="science-card">
+
+            <div class="science-icon">◉</div>
+
+            <span>STEP 02</span>
+
+            <h3>MAGNETIC FIELD</h3>
+
+            <p>
+                Earth's magnetic field guides many charged particles
+                towards the polar regions, where they can interact
+                with the upper atmosphere.
+            </p>
+
+        </div>
+
+
+        <div class="science-card">
+
+            <div class="science-icon">✧</div>
+
+            <span>STEP 03</span>
+
+            <h3>ATMOSPHERIC COLLISION</h3>
+
+            <p>
+                These energetic particles collide with oxygen
+                and nitrogen atoms and molecules in the atmosphere.
+            </p>
+
+        </div>
+
+
+        <div class="science-card">
+
+            <div class="science-icon">✦</div>
+
+            <span>STEP 04</span>
+
+            <h3>LIGHT DISPLAY</h3>
+
+            <p>
+                Excited atmospheric gases release energy as light,
+                creating the colourful auroras we see in the night sky.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- COLOURS SECTION -->
+
+<section class="colours-section section-padding" id="colours">
+
+    <div class="section-label">04 / THE LANGUAGE OF LIGHT</div>
+
+    <div class="center-heading">
+        <h2>A SKY FULL OF<br><span>COLOURS.</span></h2>
+
+        <p>
+            Every colour tells a different scientific story.
+            The gases involved and the altitude of the interaction
+            determine the colours we see.
+        </p>
+    </div>
+
+
+    <div class="colour-grid">
+
+        <div class="colour-card green">
+            <div class="colour-glow"></div>
+            <h3>EMERALD GREEN</h3>
+            <span>OXYGEN</span>
+            <p>
+                The most common aurora colour.
+                It is generally produced by oxygen at
+                altitudes around 100–150 km.
+            </p>
+        </div>
+
+
+        <div class="colour-card purple">
+            <div class="colour-glow"></div>
+            <h3>VIOLET</h3>
+            <span>NITROGEN</span>
+            <p>
+                Nitrogen emissions can create beautiful
+                purple and violet shades in auroral displays.
+            </p>
+        </div>
+
+
+        <div class="colour-card pink">
+            <div class="colour-glow"></div>
+            <h3>ROSE PINK</h3>
+            <span>NITROGEN & OXYGEN</span>
+            <p>
+                Pink shades can appear when emissions from
+                different atmospheric gases combine.
+            </p>
+        </div>
+
+
+        <div class="colour-card red">
+            <div class="colour-glow"></div>
+            <h3>CRIMSON RED</h3>
+            <span>OXYGEN</span>
+            <p>
+                High-altitude oxygen emissions can create
+                rare and beautiful red auroral displays.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- UNIVERSE SECTION -->
+
+<section class="universe-section section-padding" id="universe">
+
+    <div class="section-label">05 / BEYOND OUR ATMOSPHERE</div>
+
+    <div class="center-heading">
+
+        <h2>THE UNIVERSE<br><span>AWAITS YOU.</span></h2>
+
+        <p>
+            The aurora is just the beginning.
+            Beyond our atmosphere lies an unimaginable universe
+            filled with extraordinary celestial objects.
+        </p>
+
+    </div>
+
+
+    <div class="universe-grid">
+
+        <div class="space-card galaxy">
+            <div class="space-card-content">
+                <span>01 / GALAXIES</span>
+                <h3>ISLANDS OF<br>STARS.</h3>
+                <p>
+                    Vast collections of stars, gas, dust and dark matter
+                    held together by gravity.
+                </p>
+            </div>
+        </div>
+
+
+        <div class="space-card blackhole">
+            <div class="space-card-content">
+                <span>02 / BLACK HOLES</span>
+                <h3>BEYOND THE<br>EVENT HORIZON.</h3>
+                <p>
+                    Regions of spacetime where gravity is so strong
+                    that nothing, not even light, can escape.
+                </p>
+            </div>
+        </div>
+
+
+        <div class="space-card planets">
+            <div class="space-card-content">
+                <span>03 / PLANETS</span>
+                <h3>WORLDS<br>BEYOND EARTH.</h3>
+                <p>
+                    Discover distant worlds, fascinating atmospheres
+                    and the diversity of planetary systems.
+                </p>
+            </div>
+        </div>
+
+
+        <div class="space-card nebula">
+            <div class="space-card-content">
+                <span>04 / NEBULAE</span>
+                <h3>THE STELLAR<br>NURSERIES.</h3>
+                <p>
+                    Enormous clouds of gas and dust where
+                    stars are born and evolve.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- QUOTE SECTION -->
+
+<section class="quote-section">
+
+    <div class="quote-stars"></div>
+
+    <div class="quote-content">
+
+        <span>LOOK UP. WONDER MORE.</span>
+
+        <h2>
+            "THE UNIVERSE IS<br>
+            NOT ONLY STRANGER<br>
+            THAN WE IMAGINE,<br>
+            IT IS STRANGER THAN<br>
+            WE CAN IMAGINE."
+        </h2>
+
+        <p>— J. B. S. HALDANE</p>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="footer-main">
+
+        <div>
+            <h2>SKY<span> AURORA</span></h2>
+
+            <p>
+                A journey through the colours of our atmosphere
+                and the mysteries of the universe.
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <h4>EXPLORE</h4>
+            <a href="#home">Home</a>
+            <a href="#aurora">Auroras</a>
+            <a href="#science">Science</a>
+            <a href="#universe">Universe</a>
+        </div>
+
+        <div class="footer-links">
+            <h4>DISCOVER</h4>
+            <a href="#colours">Aurora Colours</a>
+            <a href="#science">How it works</a>
+            <a href="#universe">Space Wonders</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 SKY AURORA. EXPLORE BEYOND THE SKY.</p>
+        <p>MADE FOR THE LOVE OF THE COSMOS ✦</p>
+    </div>
+
+</footer>
+
+</body>
+</html>
